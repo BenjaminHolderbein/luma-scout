@@ -1,7 +1,7 @@
 {
  "cal-0JE8SiQKgmJoT5v": {
   "example": "SF Frontier Hackathon: Build your Autonomous Code Factory",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-4CkxHm20dbJfKOL": {
   "example": "Human in the Loop: Creative Hackathon",
@@ -9,23 +9,23 @@
  },
  "cal-4TEeXLXVUtUqg91": {
   "example": "Fly Brain & Tiny Machines: A BioCompute Hackathon by Neuraff",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-61Cv6COs4g9GKw7": {
   "example": "Grok Bot build night for women",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-63UOFcweB97l2gc": {
   "example": "Codex Hackathon Casablanca",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-8zLyKMgaKTvonbT": {
   "example": "Rebuild With Jev #3: Decision Bot Architecture + Hackathon",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-BIfGjPFqLuLbZvX": {
   "example": "Experimental Play Nights Presents: The Hexidecipadathon",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-DLxwYFBQH1LAo0O": {
   "example": "Stripe Startups Build Day San Francisco",
@@ -37,7 +37,7 @@
  },
  "cal-EVJ0XV6EJegxAT7": {
   "example": "Open Model Hack - Gradient x Google Deepmind",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-G9rNvcoz3r4AGfv": {
   "example": "Zero Downtime Hackathon | Win an NVIDIA DGX Spark AI Superco",
@@ -45,27 +45,23 @@
  },
  "cal-HWtaxKdEvkqLBYJ": {
   "example": "2026 Hack the Town",
-  "last_seen": "2026-11-23"
- },
- "cal-IfxWE7hDiIiYz9G": {
-  "example": "Make SF Better: A Hack Night with Mistral AI",
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-11-30"
  },
  "cal-Jvksy0gFBfXrzcc": {
   "example": "The Great Business Bake Off: an AI Agent Hackathon",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-KNKJBUE9rLs9fIx": {
   "example": "The Persistent Context Sprint Hackathon | Live at MongoDB .L",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-LgEZCmq6DGHfOko": {
   "example": "The Rise of AI Agents Hackathon",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-MJ28KU4lOJNFNHk": {
   "example": "London AI\u00d7Bio Hack",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-MvY3wcADGCzQG99": {
   "example": "Snowflake X Beta Fund Agent & Token Economy Hackathon",
@@ -81,7 +77,7 @@
  },
  "cal-S7gDcd9Akzu62RD": {
   "example": "Biopharma Hack Day at AWS",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-SJzaHl9rp50tyQJ": {
   "example": "Build Your AI Co-Founder Hackathon",
@@ -93,55 +89,59 @@
  },
  "cal-TOpA5LAFfuDeFpu": {
   "example": "San Francisco | Claude Build Day",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-TVpiEZu23bsIljH": {
   "example": "Superbloom x Antler: Launch Party & Hackathon",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-TmA5yec4z2YUAuY": {
   "example": "She Builds: A Women in AI \u00d7 Lovable Hackathon",
-  "last_seen": "2026-11-09"
- },
- "cal-UWI3sHKwdEMUFmd": {
-  "example": "Agentic Web - Build Night",
   "last_seen": "2026-11-09"
  },
  "cal-XSX7oXHEkUHxWCP": {
   "example": "AI Valley x Pet Zen Dog-a-thon",
   "last_seen": "2026-11-16"
  },
- "cal-cv816PW6bxfYMVP": {
-  "example": "Build Day: OpenRouter x Meta",
-  "last_seen": "2026-11-09"
+ "cal-cpKxSl3b8oZHxVY": {
+  "example": "Punk Software Hack Night: AI for Consumer Rights",
+  "last_seen": "2026-11-30"
  },
  "cal-eJ458so9iJeEV8w": {
   "example": "ITCHATHON - Solve actual problems (Waste Industry)",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-gon769OBzMlcVCo": {
   "example": "HackTalk: Winnie Street & Geoff Keeling",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
+ },
+ "cal-mmnYmrfNgxGdvQb": {
+  "example": "Ahead of Time: A Hackathon by Mistral and ClickHouse",
+  "last_seen": "2026-11-30"
+ },
+ "cal-mvNH1VHlaFtSMFx": {
+  "example": "LangChain x hackers&wizards Hackathon: Building with Agent H",
+  "last_seen": "2026-11-30"
  },
  "cal-nfkEvDFat3zN1fe": {
   "example": "Let's build AIS Context-a-thon!",
   "last_seen": "2026-11-16"
  },
- "cal-oWJafai4qVBegex": {
-  "example": "What Happens When a Country Gets Hacked? Cyberwar and the Sy",
-  "last_seen": "2026-11-09"
- },
  "cal-ofXMwxW9NLr0RDU": {
   "example": "Hardware Hack Day",
   "last_seen": "2026-11-16"
  },
+ "cal-qJCKF7ct5XX3pwB": {
+  "example": "Build Night",
+  "last_seen": "2026-11-30"
+ },
  "cal-qSyt7EAAjUBPYon": {
   "example": "Sapiens: A hackathon for human intelligence",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-rKZGvZjZWgFjKWW": {
   "example": "Miro \u00d7 n8n hackathon: From diagram to automation",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-sDJfMC6BdLAM99V": {
   "example": "SF Non-Slop Hackathon | Pangram x Kino x Capy x Paper",
@@ -149,14 +149,14 @@
  },
  "cal-vR3QHKpu8K6AzK0": {
   "example": "The Physical AI Sprint Hackathon",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-yrYsEKDQ91hPMWy": {
   "example": "Stripe Startups Build Day Sydney",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  },
  "cal-zkDNpjkeOUbcOcF": {
   "example": "DNAForge & MTC Berkeley: AI \u00d7 Biology Hackathon",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-30"
  }
 }

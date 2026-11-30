@@ -9,23 +9,38 @@
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
   "tier": "hackathon"
  },
- "cv-495dc413-fc3e-4ea9-8adb-8d1cd0d62e56": {
-  "event_date": "2026-11-22T01:00:00+00:00",
-  "first_notified": "2026-11-16T14:37:14.244156+00:00",
+ "cv-0f4412f0-00c6-48b6-9c3d-34a9e5ab5979": {
+  "event_date": "2026-12-05T06:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-2229096b-1533-41d8-8b49-87f77abd7789": {
+  "event_date": "2026-12-01T04:30:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-2e1029cb-93ea-46d9-99e0-8fa923c9c998": {
+  "event_date": "2026-12-02T20:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-30b24d1e-1008-426f-bb08-d2ef8dd85e72": {
+  "event_date": "2026-12-05T06:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-36a325be-1354-462a-9bd4-0cd6010125ad": {
+  "event_date": "2026-12-04T05:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-52132bc4-6ce2-46c3-a6bb-5fd9bf3f420a": {
+  "event_date": "2026-12-18T03:30:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "hackathon"
  },
  "cv-6840d56a-75f2-4e4e-8288-bb2dd3c77927": {
   "event_date": "2026-12-12T04:00:00+00:00",
-  "first_notified": "2026-11-09T14:37:07.148999+00:00",
-  "tier": "hackathon"
- },
- "cv-6a9fd9ea-778e-4ee8-b498-5389cb1bb1c5": {
-  "event_date": "2026-11-21T04:00:00+00:00",
-  "first_notified": "2026-11-09T14:37:07.148999+00:00",
-  "tier": "hackathon"
- },
- "cv-6cd0d1a9-dfc7-4309-9093-8dea902b20ec": {
-  "event_date": "2026-11-24T04:30:00+00:00",
   "first_notified": "2026-11-09T14:37:07.148999+00:00",
   "tier": "hackathon"
  },
@@ -34,24 +49,84 @@
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
   "tier": "hackathon"
  },
- "cv-7ba090f2-47b6-402c-8108-f48b8634b993": {
-  "event_date": "2026-11-23T02:00:00+00:00",
-  "first_notified": "2026-11-16T14:37:14.244156+00:00",
-  "tier": "hackathon"
- },
  "cv-9b6c72ec-4b87-47b3-9e40-499bb5ec6d8e": {
   "event_date": "2026-11-29T03:30:00+00:00",
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
   "tier": "hackathon"
  },
- "cv-e7d245db-be51-4e50-b178-d4724702e42a": {
-  "event_date": "2026-11-25T03:00:00+00:00",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
+ "cv-9ed6418a-944c-4156-8be2-c889c333cc1e": {
+  "event_date": "2026-12-10T05:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-a9d41b97-0fe3-4508-8bac-eb0a9be85c0e": {
+  "event_date": "2026-12-05T03:30:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-ac19ccb1-ca81-49c7-a4a8-44afb4d37045": {
+  "event_date": "2026-12-04T04:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-c01c79ee-7cf4-440f-a1bb-20f4997e48ef": {
+  "event_date": "2026-12-09T04:30:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-c8dfb63f-d2ea-4d79-a9cb-591a0392effe": {
+  "event_date": "2026-12-05T05:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-cd33baff-de4b-4150-9aa4-54d685eaf706": {
+  "event_date": "2026-12-06T02:30:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-d7e54534-0ced-4539-9ce9-fd610f51574f": {
+  "event_date": "2026-12-03T23:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-d8ff5972-b126-42b2-98dc-b99c49cce6ff": {
+  "event_date": "2026-12-09T04:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-e070ba37-38ac-4a23-8db8-6b4f2af06497": {
+  "event_date": "2026-12-07T01:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "cv-e0d4fc70-d50a-4383-9497-f4278c69ff94": {
+  "event_date": "2026-12-03T05:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-ebb1b260-56fe-44ef-b092-9991a223112d": {
+  "event_date": "2026-12-04T02:30:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "cv-f0904ec5-1668-48f0-9b77-3ddc01cde1c6": {
+  "event_date": "2026-12-07T02:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "hackathon"
  },
  "cv-f7f9af84-f4ad-45d6-84f6-8d066a92a515": {
   "event_date": "2026-11-30T04:00:00+00:00",
   "first_notified": "2026-11-09T14:37:07.148999+00:00",
+  "tier": "hackathon"
+ },
+ "cv-fc688e83-c8c9-4bda-b3e4-6ad361f664c6": {
+  "event_date": "2026-12-12T21:00:00+00:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "devpost-30463": {
+  "event_date": "2027-02-11T00:00:00-08:00",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "hackathon"
  },
  "devpost-31141": {
@@ -64,6 +139,11 @@
   "first_notified": "2026-11-02T15:01:53.014155+00:00",
   "tier": "hackathon"
  },
+ "evt-0HzkGqdQ9IpnG6D": {
+  "event_date": "2026-12-04T05:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
  "evt-0zGu9ZSXHIuDwyl": {
   "event_date": "2026-12-06T02:00:00.000Z",
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
@@ -74,9 +154,9 @@
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
   "tier": "hackathon"
  },
- "evt-5szAWnKqogWi8G5": {
-  "event_date": "2026-11-25T05:00:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
+ "evt-56Kynl2HqJvGl6y": {
+  "event_date": "2026-12-03T05:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "bigfree"
  },
  "evt-5to1fXB42y1Ddgo": {
@@ -84,19 +164,19 @@
   "first_notified": "2026-11-16T14:37:14.244156+00:00",
   "tier": "hackathon"
  },
- "evt-7mSa3jiZBTiNyjY": {
-  "event_date": "2026-11-25T05:30:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
-  "tier": "food"
+ "evt-AMxtBRDiAHg46dV": {
+  "event_date": "2027-01-04T04:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
  },
  "evt-EWxqxkinWfjzUiL": {
   "event_date": "2026-12-14T03:00:00.000Z",
   "first_notified": "2026-11-23T14:30:49.711145+00:00",
   "tier": "hackathon"
  },
- "evt-HCkx4ZF5HMlcCA7": {
-  "event_date": "2026-11-24T04:00:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
+ "evt-EoDffyOmZIs9lD4": {
+  "event_date": "2026-12-02T05:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "bigfree"
  },
  "evt-Idth15LWAl7MhKh": {
@@ -114,10 +194,15 @@
   "first_notified": "2026-10-19T14:40:11.830896+00:00",
   "tier": "hackathon"
  },
- "evt-MeyQcbVOIcrprsb": {
-  "event_date": "2026-11-25T06:00:00.000Z",
-  "first_notified": "2026-11-09T14:37:07.148999+00:00",
-  "tier": "hackathon"
+ "evt-KRoHzdQkv1dCLJO": {
+  "event_date": "2026-12-04T00:30:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "evt-MVmb4ZrULijvV6p": {
+  "event_date": "2026-12-04T04:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
  },
  "evt-Mv0pthzQNO8EAaj": {
   "event_date": "2026-12-09T06:00:00.000Z",
@@ -139,25 +224,10 @@
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
   "tier": "hackathon"
  },
- "evt-XDeBPhHgQvPOzj3": {
-  "event_date": "2026-11-24T05:00:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
-  "tier": "hackathon"
- },
- "evt-a3GJMBWY97jLyE9": {
-  "event_date": "2026-11-21T03:30:00.000Z",
-  "first_notified": "2026-10-19T14:40:11.830896+00:00",
-  "tier": "hackathon"
- },
  "evt-bA4Zzdl5CLH5oBr": {
   "event_date": "2026-12-10T05:30:00.000Z",
   "first_notified": "2026-11-16T14:37:14.244156+00:00",
   "tier": "hackathon"
- },
- "evt-bCPLclCgUziRR9e": {
-  "event_date": "2026-11-25T04:00:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
-  "tier": "bigfree"
  },
  "evt-bGgPTchDfJodvry": {
   "event_date": "2026-12-06T04:00:00.000Z",
@@ -169,40 +239,40 @@
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
   "tier": "hackathon"
  },
- "evt-booEeSd7NQqgU5R": {
-  "event_date": "2026-11-23T03:00:00.000Z",
-  "first_notified": "2026-11-02T15:01:53.014155+00:00",
-  "tier": "hackathon"
- },
- "evt-eOpdMgnnLHbAFZX": {
-  "event_date": "2026-11-22T01:00:00.000Z",
-  "first_notified": "2026-11-16T14:37:14.244156+00:00",
-  "tier": "hackathon"
- },
- "evt-gPBcobemnyAxXdv": {
-  "event_date": "2026-11-22T03:00:00.000Z",
-  "first_notified": "2026-11-16T14:37:14.244156+00:00",
+ "evt-d7Tg3T0V1hX1PBb": {
+  "event_date": "2026-12-05T04:30:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "bigfree"
  },
- "evt-ge6EUyIwC5Ctepe": {
-  "event_date": "2026-11-26T21:00:00.000Z",
-  "first_notified": "2026-11-16T14:37:14.244156+00:00",
+ "evt-ipQBNfeIdi07XJx": {
+  "event_date": "2026-12-07T04:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "hackathon"
  },
- "evt-gvUGFeqO4DBSmBt": {
-  "event_date": "2026-11-20T20:00:00.000Z",
-  "first_notified": "2026-11-09T14:37:07.148999+00:00",
-  "tier": "hackathon"
+ "evt-iwGpB6tVtDnAW7o": {
+  "event_date": "2026-12-03T05:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
  },
- "evt-mtUfFnfjzDN27Ai": {
-  "event_date": "2026-11-24T04:30:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
-  "tier": "hackathon"
+ "evt-kuEvIAdVfelEYqH": {
+  "event_date": "2026-12-03T05:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
+ },
+ "evt-mAsXX4Q6MKyA6rC": {
+  "event_date": "2026-12-03T05:30:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
  },
  "evt-nAlzxD5P2vwy4rf": {
   "event_date": "2026-11-29T03:30:00.000Z",
   "first_notified": "2026-10-05T14:33:48.847239+00:00",
   "tier": "hackathon"
+ },
+ "evt-pDX51oAO5bAquFR": {
+  "event_date": "2026-12-06T03:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "bigfree"
  },
  "evt-qRVdUTqGL1NxWYj": {
   "event_date": "2026-12-06T22:00:00.000Z",
@@ -214,29 +284,44 @@
   "first_notified": "2026-11-23T14:29:22.757708+00:00",
   "tier": "hackathon"
  },
- "evt-wyX3tIWD3Hxorcb": {
-  "event_date": "2026-11-26T03:00:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
+ "evt-tDfWPwT8LPDnW8S": {
+  "event_date": "2026-12-04T06:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "evt-uNSQOJe1897CuUo": {
+  "event_date": "2026-12-03T05:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "food"
+ },
+ "evt-yJ4qGBfGRijtjmn": {
+  "event_date": "2026-12-14T04:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
  },
  "evt-yeUFG4lmSpYLegb": {
   "event_date": "2026-12-06T01:00:00.000Z",
   "first_notified": "2026-11-02T15:01:53.014155+00:00",
   "tier": "hackathon"
  },
- "hackclub-0PvIqe": {
-  "event_date": "2026-11-22T11:15:00.000Z",
-  "first_notified": "2026-09-21T14:17:06.768627+00:00",
+ "hackclub-pmyIlv": {
+  "event_date": "2027-01-24T05:30:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "hackathon"
  },
- "meetup-317172029": {
-  "event_date": "2026-11-24T03:30:00.000Z",
-  "first_notified": "2026-11-23T14:29:22.757708+00:00",
+ "hackclub-r5KIJ4": {
+  "event_date": "2027-01-23T08:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
   "tier": "hackathon"
  },
- "meetup-317341867": {
-  "event_date": "2026-11-22T22:00:00.000Z",
-  "first_notified": "2026-11-16T14:37:14.244156+00:00",
-  "tier": "bigfree"
+ "meetup-315783990": {
+  "event_date": "2026-12-16T03:00:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
+ },
+ "meetup-317172030": {
+  "event_date": "2026-12-01T03:30:00.000Z",
+  "first_notified": "2026-11-30T14:29:36.016600+00:00",
+  "tier": "hackathon"
  }
 }
